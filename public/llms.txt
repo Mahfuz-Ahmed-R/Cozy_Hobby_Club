@@ -1,4 +1,4 @@
-# Cozy Hobby Club
+﻿# Cozy Hobby Club
 
 > Screen-free hobby night ideas, journaling party prompts, and free printable trackers.
 
@@ -24,3 +24,8 @@ Cozy Hobby Club curates practical, screen-free hobby guides, journaling prompts,
 - Adult Sleepover Ideas: Hobby Night Edition: /posts/adult-sleepover-ideas-hobby-night-edition
 - Mood Tracker Journal Page Template: /posts/mood-tracker-journal-page-template
 - Monthly Bullet Journal Spread Ideas for Beginners: /posts/monthly-bullet-journal-spread-ideas-for-beginners
+
+## Sitemap & Feed
+- [XML Sitemap](https://cozy-hobby-club.pages.dev/sitemap.xml)
+- [RSS Feed](https://cozy-hobby-club.pages.dev/feed.xml)
+
